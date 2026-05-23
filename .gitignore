@@ -1,0 +1,19 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Hardhat
+cache/
+artifacts/
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Environment (NEVER upload this — contains your private key!)
+.env
+
+# Logs
+*.log
+npm-debug.log*
